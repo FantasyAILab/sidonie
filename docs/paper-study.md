@@ -1,6 +1,6 @@
 # Paper study workflow / 论文学习工作流
 
-> The full guide behind the paper study section of the [README](../README.md) / [中文 README](../README_zh.md).
+> The full guide behind the paper study section of the [README](../README.md) / [中文 README](../README.zh-CN.md).
 > Screenshots live in `docs/screenshots/paper-*.png` (`-zh` for Chinese). AI panels in the screenshots show
 > hand-written demo content; no model output is included. / 截图中的 AI 面板为手写演示文本，并非真实模型输出。
 

@@ -17,13 +17,13 @@
   ],
   "author": "Melon (李辉) (https://fantasyailab.com/)",
   "license": "MIT",
-  "homepage": "https://melonlee.github.io/sidonie/",
+  "homepage": "https://fantasyailab.github.io/sidonie/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/melonlee/sidonie.git"
+    "url": "git+https://github.com/FantasyAILab/sidonie.git"
   },
   "bugs": {
-    "url": "https://github.com/melonlee/sidonie/issues"
+    "url": "https://github.com/FantasyAILab/sidonie/issues"
   },
   "type": "module",
   "engines": {

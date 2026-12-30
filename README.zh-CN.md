@@ -8,13 +8,13 @@
 从发现、收藏、阅读、理解、标注、复习到引用，一条龙完成。<br />
 全部运行在你的浏览器里，用你自己的 API Key，无需账号，没有服务器。
 
-[![CI](https://github.com/melonlee/sidonie/actions/workflows/ci.yml/badge.svg)](https://github.com/melonlee/sidonie/actions/workflows/ci.yml)
+[![CI](https://github.com/FantasyAILab/sidonie/actions/workflows/ci.yml/badge.svg)](https://github.com/FantasyAILab/sidonie/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-1C1917.svg)](./LICENSE)
-[![在线体验](https://img.shields.io/badge/在线体验-GitHub_Pages-E79A3B.svg)](https://melonlee.github.io/sidonie/app/)
+[![在线体验](https://img.shields.io/badge/在线体验-GitHub_Pages-E79A3B.svg)](https://fantasyailab.github.io/sidonie/app/)
 ![React 19](https://img.shields.io/badge/React-19-57534E.svg)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.8-57534E.svg)
 
-**[在线体验](https://melonlee.github.io/sidonie/app/)** · [官网](https://melonlee.github.io/sidonie/) · [功能](#功能) · [论文学习](#大人的论文学习从雷达到引用) · [隐私](#隐私与数据) · [快速开始](#快速开始) · [常见问题](#常见问题) · [English](./README.md)
+**[在线体验](https://fantasyailab.github.io/sidonie/app/)** · [官网](https://fantasyailab.github.io/sidonie/) · [功能](#功能) · [论文学习](#大人的论文学习从雷达到引用) · [隐私](#隐私与数据) · [快速开始](#快速开始) · [常见问题](#常见问题) · [English](./README.md)
 
 <sub>由 <a href="https://fantasyailab.com/">FantasyAI Lab</a> 出品</sub>
 
@@ -151,7 +151,7 @@ Sidonie 伴学是一个纯静态网页应用：**没有 Sidonie 后端，不需�
 环境要求：Node.js 20+，以及至少一家服务商的 API Key。
 
 ```bash
-git clone https://github.com/melonlee/sidonie.git
+git clone https://github.com/FantasyAILab/sidonie.git
 cd sidonie
 npm install
 npm run dev        # http://localhost:3000
@@ -185,7 +185,7 @@ npm test           # vitest（间隔复习、BM25、引用格式、章节切分�
 - **其他平台**：运行 `VITE_BASE=/你的子路径/ npm run build`。部署在根路径时不用设置。
 - **可选**：把 `VITE_ARXIV_PROXY` 设为你自己的 CORS 代理（代理地址前缀，后面会拼接编码后的 arXiv URL），这样学术雷达就不依赖公共代理。在 GitHub 上把它添加为仓库 *Variable* 即可。
 
-**项目官网**：<https://melonlee.github.io/sidonie/>（中英文）。源码在 [`website/`](./website/)，纯 HTML/CSS，无需构建。同一个 GitHub Pages 部署把官网放在根路径、应用放在 `/app/`，详见 [website/README.md](./website/README.md)。
+**项目官网**：<https://fantasyailab.github.io/sidonie/>（中英文）。源码在 [`website/`](./website/)，纯 HTML/CSS，无需构建。同一个 GitHub Pages 部署把官网放在根路径、应用放在 `/app/`，详见 [website/README.md](./website/README.md)。
 
 ## 技术栈
 
@@ -263,11 +263,11 @@ npm run typecheck && npm test && npm run build
 
 ## 关于作者
 
-Sidonie 伴学由 **Melon（李辉）** 开发。他是一名 AI 全栈工程师，也是 [FantasyAI Lab](https://fantasyailab.com/) 的创始人，专注于可靠的 AI Agent、多智能体系统和实用 AI 产品。更多信息见 [fantasyailab.com](https://fantasyailab.com/) 与 [Melon（李辉）个人页](https://fantasyailab.com/melon-lihui.html)。
+Sidonie 伴学由 **Melon（李辉）** 开发。他是一名 AI 全栈工程师，也是 [FantasyAI Lab](https://fantasyailab.com/) 的创始人，专注于可靠的 AI Agent、多智能体系统和实用 AI 产品。更多信息见 [fantasyailab.com](https://fantasyailab.com/)。
 
 ## Star 趋势
 
-[![Star History Chart](https://api.star-history.com/svg?repos=melonlee/sidonie&type=Date)](https://star-history.com/#melonlee/sidonie&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=FantasyAILab/sidonie&type=Date)](https://star-history.com/#FantasyAILab/sidonie&Date)
 
 ## 许可证
 

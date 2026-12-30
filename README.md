@@ -8,13 +8,13 @@ Two things in one place: <b>help your child learn</b> a little every day, and gi
 a proper <b>paper study workflow</b>: find, save, read, understand, annotate, review and cite.<br />
 It all runs in your browser with your own API key. No account, no server.
 
-[![CI](https://github.com/melonlee/sidonie/actions/workflows/ci.yml/badge.svg)](https://github.com/melonlee/sidonie/actions/workflows/ci.yml)
+[![CI](https://github.com/FantasyAILab/sidonie/actions/workflows/ci.yml/badge.svg)](https://github.com/FantasyAILab/sidonie/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-1C1917.svg)](./LICENSE)
-[![Live demo](https://img.shields.io/badge/Live_demo-GitHub_Pages-E79A3B.svg)](https://melonlee.github.io/sidonie/app/)
+[![Live demo](https://img.shields.io/badge/Live_demo-GitHub_Pages-E79A3B.svg)](https://fantasyailab.github.io/sidonie/app/)
 ![React 19](https://img.shields.io/badge/React-19-57534E.svg)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.8-57534E.svg)
 
-**[Live demo](https://melonlee.github.io/sidonie/app/)** · [Website](https://melonlee.github.io/sidonie/) · [Features](#features) · [Paper study](#paper-study-from-radar-to-citation) · [Privacy](#privacy--your-data) · [Quick start](#quick-start) · [FAQ](#faq) · [中文](./README_zh.md)
+**[Live demo](https://fantasyailab.github.io/sidonie/app/)** · [Website](https://fantasyailab.github.io/sidonie/en/) · [Features](#features) · [Paper study](#paper-study-from-radar-to-citation) · [Privacy](#privacy--your-data) · [Quick start](#quick-start) · [FAQ](#faq) · [简体中文](./README.zh-CN.md)
 
 <sub>by <a href="https://fantasyailab.com/">FantasyAI Lab</a></sub>
 
@@ -26,16 +26,16 @@ It all runs in your browser with your own API key. No account, no server.
 
 <img src="docs/assets/brand/app-icon-256.png" alt="The Sidonie moon rabbit reading a book" width="112" align="right" />
 
-Sidonie (Chinese name: 伴学, "learning companion") is named after my wife and inspired by our child. Every day I watched the two of them use AI tools that weren't really built for them. The tools were too generic for a child's homework and too scattered for a parent who still wants to keep up with research. So I built one place for both. It started with the people closest to me, and if it works for them it may work for your family too.
+Sidonie ("learning companion") is named after my wife and inspired by our child. Every day I watched the two of them use AI tools that weren't really built for them. The tools were too generic for a child's homework and too scattered for a parent who still wants to keep up with research. So I built one place for both. It started with the people closest to me, and if it works for them it may work for your family too.
 
-The mascot is a moon rabbit (玉兔), chosen for Sidonie because my wife loves rabbits; it reads an open book in front of the moon, the rabbit that reads along with your child (陪孩子一起读书的玉兔), and belongs to the [FantasyAI Lab](https://fantasyailab.com/) mascot family.
+The mascot is a moon rabbit, chosen for Sidonie because my wife loves rabbits; it reads an open book in front of the moon, the rabbit that reads along with your child, and belongs to the [FantasyAI Lab](https://fantasyailab.com/) mascot family.
 
 Two pillars, one shared foundation:
 
 | | For | What you get |
 | --- | --- | --- |
-| **Help Child** (帮孩子学) | your child, with you alongside | A curriculum map, concept and quiz cards, and spaced review. Learn a concept, practise, and come back when it's due. It isn't just a chat box. |
-| **Paper study** (大人的论文学习) | the grown-ups | Paper Radar finds new arXiv papers; a reading list and a paper workspace take you from first skim to highlights, flashcards and a ready-made citation. |
+| **Help Child** | your child, with you alongside | A curriculum map, concept and quiz cards, and spaced review. Learn a concept, practise, and come back when it's due. It isn't just a chat box. |
+| **Paper study** | the grown-ups | Paper Radar finds new arXiv papers; a reading list and a paper workspace take you from first skim to highlights, flashcards and a ready-made citation. |
 | **Chat + Notes** | everyone | Multi-model chat and notes that both pillars save into. |
 
 - **Private by default.** Chats, notes, your child's progress, your papers and your keys stay in your browser's storage.
@@ -153,7 +153,7 @@ Tips: use API keys with spending limits. On a shared computer, use **Settings �
 Requirements: Node.js 20+ and an API key from at least one provider.
 
 ```bash
-git clone https://github.com/melonlee/sidonie.git
+git clone https://github.com/FantasyAILab/sidonie.git
 cd sidonie
 npm install
 npm run dev        # http://localhost:3000
@@ -187,7 +187,7 @@ The app is fully static, so any static host works.
 - **Elsewhere:** run `VITE_BASE=/your/sub/path/ npm run build`, or leave `VITE_BASE` unset to serve from the root.
 - **Optional:** set `VITE_ARXIV_PROXY` to a CORS proxy you control (a prefix to which the encoded arXiv URL is appended) so Paper Radar doesn't depend on a public proxy. On GitHub, add it as a repository *variable*.
 
-**Project website:** <https://melonlee.github.io/sidonie/> (Chinese + English). Source in [`website/`](./website/), plain HTML/CSS with no build step. One GitHub Pages deployment serves the website at the root and the app under `/app/`; see [website/README.md](./website/README.md).
+**Project website:** <https://fantasyailab.github.io/sidonie/en/> (Chinese + English). Source in [`website/`](./website/), plain HTML/CSS with no build step. One GitHub Pages deployment serves the website at the root and the app under `/app/`; see [website/README.md](./website/README.md).
 
 ## Tech stack
 
@@ -202,7 +202,7 @@ services/srs.ts              spaced-repetition scheduler shared by Help Child an
 components/NotesView.tsx     Notes
 services/geminiService.ts    model routing, streaming, BYOK key handling
 constants.ts                 models, prompts, default curriculum, en/zh strings
-docs/assets/brand/           moon-rabbit icons and favicons, logo (incl. 伴学 wordmark), banners, posters (+ SVG masters and build scripts in src/)
+docs/assets/brand/           moon-rabbit icons and favicons, logo (including the Chinese wordmark), banners, posters (+ SVG masters and build scripts in src/)
 website/                     static project website, deployable on its own (see website/README.md)
 ```
 
@@ -265,12 +265,12 @@ npm run typecheck && npm test && npm run build
 
 ## About
 
-Sidonie is built by **Melon (李辉)**, an AI full-stack engineer and the founder of [FantasyAI Lab](https://fantasyailab.com/), who builds reliable AI agents, multi-agent systems and practical AI products. Read more at [fantasyailab.com](https://fantasyailab.com/) and on [Melon's profile page](https://fantasyailab.com/melon-lihui.html).
+Sidonie is built by **Hui Li (Melon)**, an AI full-stack engineer and the founder of [FantasyAI Lab](https://fantasyailab.com/), who builds reliable AI agents, multi-agent systems and practical AI products. Read more at [fantasyailab.com](https://fantasyailab.com/).
 
 ## Star history
 
-[![Star History Chart](https://api.star-history.com/svg?repos=melonlee/sidonie&type=Date)](https://star-history.com/#melonlee/sidonie&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=FantasyAILab/sidonie&type=Date)](https://star-history.com/#FantasyAILab/sidonie&Date)
 
 ## License
 
-[MIT](./LICENSE) © 2026 Melon (李辉)
+[MIT](./LICENSE) © 2026 Hui Li (Melon)
